@@ -1,7 +1,3 @@
 # README
 
-## updated readme
-
-### updated from new_file branch
-
-and another
+## There info about this project and some funny jokes btw.
